@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this data bundle or audit in your research, please cite it as below."
+title: "The Gaia DR4 P = 0.2000 d Eclipsing-Binary Pipeline Wall, Asymmetric 2:1 Aliasing, Direct Outer-Orbit LTTE Shifts, and Inverted-Hierarchy Sub-Rucinski Multiples (AS-019)"
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-sub-rucinski-eclipsing-binaries"
+url: "https://slopdealer.com/research/papers/as-019/"
