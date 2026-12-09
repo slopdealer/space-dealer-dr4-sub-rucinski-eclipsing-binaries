@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this data bundle or audit in your research, please cite it as below."
-title: "The Gaia DR4 P = 0.2000 d Eclipsing-Binary Pipeline Wall, Asymmetric 2:1 Aliasing, Direct Outer-Orbit LTTE Shifts, and Inverted-Hierarchy Sub-Rucinski Multiples (AS-019)"
+title: "Gaia DR4 eclipsing binaries below 0.22 days: the inherited 0.2-day period floor, half-period aliases, light-travel-time candidates and wide companions (AS-019)"
 type: dataset
 authors:
   - family-names: Russell
