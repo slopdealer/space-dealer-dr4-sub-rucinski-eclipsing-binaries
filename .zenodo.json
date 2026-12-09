@@ -1,7 +1,7 @@
 {
   "title": "Gaia DR4 eclipsing binaries below 0.22 days: the inherited 0.2-day period floor, half-period aliases, light-travel-time candidates and wide companions (AS-019)",
   "upload_type": "dataset",
-  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-019 (Slop Dealer Research Institute, Perth, WA, Australia). Low-mass contact binaries exhibit a classic short-period cutoff near P = 0.22 d (the Rucinski limit, Rucinski 1992, 2007), set by the finite nuclear and magnetic-braking timescale required for M/K dwarfs to spiral into Roche contact plus the action of Kozai-Lidov third bodies. With Gaia Data Release 4 expanding gaiadr4.varieclipsingbinary to 2,392,500 eclipsing binaries over a 66-month baseline, any study of the sub-Rucinski edge (P <= 0.22 d), imminent stellar mergers (dP/dt < 0), ultracompact WD/sdB binaries, or hierarchical triples depends directly on how cleanly the DR4 variability pipeline behaves near its high-frequency boundary. Auditing all 11,554 entries with P <= 0.22 d (100% zero-truncation census) against Gaia DR3, bias-corrected DR4 astrometry (tentativeparallaxbias), nsstwobodyorbit, ESA 10\" and 60\" cone searches, 10-year NEOWISE-R mid-IR light curves, GALEX, NASA HEASARC (eRASS1, 2RXS, NVSS), and NOIRLab DESI/SDSS exposes four sharp findings. 1. A hard P = 0.2000 d (f < 5.000 d^-1) pipeline ceiling with zero entries below 0.20 d: Across all 2,392,500 rows in gaiadr4.varieclipsingbinary, the shortest reported period is 0.200007 d (max f = 4.999816 d^-1), with exact zero stars below 0.2000 d. Every ultracompact double white dwarf, AM CVn, and sub-4.8 hr HW Vir / WD+M post-common-envelope binary is excluded from varieclipsingbinary unless it aliases upward across the boundary. 2. A two-way aliasing trap inside 0.20 to 0.22 d proven by Eggleton Roche. Full interactive paper and figures: https://slopdealer.com/research/papers/as-019/",
+  "description": "We audited all 11,554 entries with periods of 0.22 days or less in the Gaia DR4 eclipsing-binary table. No entry has a period below 0.2000 days, the same floor as Gaia DR3, so this confirms the documented frequency-search limit rather than revealing a new one. Of 5,997 systems matched to DR3, 1,126 (18.8%) are reported at half their DR3 period, and Roche-lobe sizes show these are half-period aliases; reverse flips cannot enter this sample, so their absence carries no information. Binaries with Gaia outer orbits show more DR3-to-DR4 frequency shifts than single binaries (4 of 13 against 76 of 3,821), a small-number light-travel-time hint that needs eclipse timing, and we list a candidate ((2+1)+1) quadruple, DR4 1108016113998328960. Version 1.1.0 (2026-12-09) carries the revised title and summary. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-019/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -23,5 +23,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }
